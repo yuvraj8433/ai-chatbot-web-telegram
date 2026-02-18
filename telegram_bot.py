@@ -7,7 +7,7 @@ load_dotenv()
 
 
 BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN")
-API_URL = "http://127.0.0.1:5000/api/chat"
+API_URL = "https://web-production-079c.up.railway.app/api/chat"
 
 async def handle_message(update: Update, context: ContextTypes.DEFAULT_TYPE):
     user_text = update.message.text
